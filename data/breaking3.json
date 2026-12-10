@@ -1,6 +1,6 @@
 {
   "race": "breaking3",
-  "fetchedAt": "2026-12-09T21:08:11.861Z",
+  "fetchedAt": "2026-12-10T09:42:36.752Z",
   "source": "notion:3d957119b440819f8b86f91e37450996",
   "metrics": {
     "pacers": {
@@ -37,19 +37,19 @@
       "metric": "Pace vs 2026",
       "value": 1.34,
       "display": "1.34x",
-      "detail": "288 at day 131 in 2027 against 214 at day 131 in 2026."
+      "detail": "293 at day 132 in 2027 against 218 at day 132 in 2026."
     },
     "percent": {
       "metric": "Field filled",
-      "value": 0.96,
-      "display": "96%",
-      "detail": "12 places remaining against the 300 budget cap. Internal cap is 350 for no-show headroom; fill rate is deliberately tracked against 300."
+      "value": 0.9766666666666667,
+      "display": "97.7%",
+      "detail": "7 places remaining against the 300 budget cap. Internal cap is 350 for no-show headroom; fill rate is deliberately tracked against 300."
     },
     "registered": {
       "metric": "Registered now",
-      "value": 288,
-      "display": "288 of 300",
-      "detail": "Runners only. Day 131 of 239 in the 2027 window. 5 pacers excluded, so 293 people are registered in total."
+      "value": 293,
+      "display": "293 of 300",
+      "detail": "Runners only. Day 132 of 239 in the 2027 window. 5 pacers excluded, so 298 people are registered in total."
     }
   }
 }
