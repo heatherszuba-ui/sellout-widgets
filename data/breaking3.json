@@ -1,6 +1,6 @@
 {
   "race": "breaking3",
-  "fetchedAt": "2026-12-13T17:51:07.301Z",
+  "fetchedAt": "2026-12-14T07:58:27.560Z",
   "source": "notion:3d957119b440819f8b86f91e37450996",
   "metrics": {
     "pacers": {
@@ -11,15 +11,15 @@
     },
     "projected_cap": {
       "metric": "Projected to hit 300",
-      "value": 134,
-      "display": "Day 134 (2026-12-12)",
-      "detail": "2026's demand curve scaled by the current 1.33x, crossing 300 on day 134 of 239."
+      "value": 135,
+      "display": "Day 135 (2026-12-13)",
+      "detail": "2026's demand curve scaled by the current 1.31x, crossing 300 on day 135 of 239."
     },
     "projected_race_day": {
       "metric": "Projected field on race day",
       "value": 300,
       "display": "300 of 300",
-      "detail": "2026's 250 scaled by the current 1.33x pace, capped at 300. Held flat past day 141 rather than extrapolated, so this is a floor."
+      "detail": "2026's 250 scaled by the current 1.31x pace, capped at 300. Held flat past day 141 rather than extrapolated, so this is a floor."
     },
     "prior_outcome": {
       "metric": "2026 outcome",
@@ -35,9 +35,9 @@
     },
     "pace": {
       "metric": "Pace vs 2026",
-      "value": 1.33,
-      "display": "1.33x",
-      "detail": "305 at day 135 in 2027 against 229 at day 135 in 2026."
+      "value": 1.31,
+      "display": "1.31x",
+      "detail": "305 at day 136 in 2027 against 232 at day 136 in 2026."
     },
     "percent": {
       "metric": "Field filled",
@@ -49,7 +49,7 @@
       "metric": "Registered now",
       "value": 305,
       "display": "305 of 300",
-      "detail": "Runners only. Day 135 of 239 in the 2027 window. 5 pacers excluded, so 310 people are registered in total."
+      "detail": "Runners only. Day 136 of 239 in the 2027 window. 5 pacers excluded, so 310 people are registered in total."
     }
   }
 }
