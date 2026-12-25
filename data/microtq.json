@@ -1,6 +1,6 @@
 {
   "race": "microtq",
-  "fetchedAt": "2026-12-24T10:40:46.334Z",
+  "fetchedAt": "2026-12-25T10:39:46.942Z",
   "source": "notion:3d957119b44081529a8ffa6b310f6e99",
   "metrics": {
     "pacers": {
@@ -37,7 +37,7 @@
       "metric": "Pace vs 2026",
       "value": 2.06,
       "display": "2.06x",
-      "detail": "179 at day 146 in 2027 against 87 at day 146 in 2026."
+      "detail": "179 at day 147 in 2027 against 87 at day 147 in 2026."
     },
     "percent": {
       "metric": "Field filled",
@@ -49,7 +49,7 @@
       "metric": "Registered now",
       "value": 179,
       "display": "179 of 300",
-      "detail": "Runners only. Day 146 of 240 in the 2027 window. 5 pacers excluded, so 184 people are registered in total."
+      "detail": "Runners only. Day 147 of 240 in the 2027 window. 5 pacers excluded, so 184 people are registered in total."
     }
   }
 }
