@@ -1,6 +1,6 @@
 {
   "race": "breaking3",
-  "fetchedAt": "2026-12-25T10:39:46.724Z",
+  "fetchedAt": "2026-12-26T10:06:17.596Z",
   "source": "notion:3d957119b440819f8b86f91e37450996",
   "metrics": {
     "pacers": {
@@ -49,7 +49,7 @@
       "metric": "Registered now",
       "value": 305,
       "display": "305 of 300",
-      "detail": "Runners only. Day 147 of 239 in the 2027 window. 7 pacers excluded, so 312 people are registered in total."
+      "detail": "Runners only. Day 148 of 239 in the 2027 window. 7 pacers excluded, so 312 people are registered in total."
     }
   }
 }
