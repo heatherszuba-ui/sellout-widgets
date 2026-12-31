@@ -1,12 +1,12 @@
 {
   "race": "breaking3",
-  "fetchedAt": "2026-12-30T15:14:01.186Z",
+  "fetchedAt": "2026-12-31T11:02:40.510Z",
   "source": "notion:3d957119b440819f8b86f91e37450996",
   "metrics": {
     "pacers": {
       "metric": "Pacers registered",
-      "value": 7,
-      "display": "7",
+      "value": 9,
+      "display": "9",
       "detail": "Identified by the \"pacer2027\" coupon and excluded from every number above. 2026 is left as recorded and is not re-filtered. A 0 here when you expect pacers means the coupon code in races.ts no longer matches what they are using."
     },
     "projected_cap": {
@@ -49,7 +49,7 @@
       "metric": "Registered now",
       "value": 304,
       "display": "304 of 300",
-      "detail": "Runners only. Day 152 of 239 in the 2027 window. 7 pacers excluded, so 311 people are registered in total."
+      "detail": "Runners only. Day 153 of 239 in the 2027 window. 9 pacers excluded, so 313 people are registered in total."
     }
   }
 }
